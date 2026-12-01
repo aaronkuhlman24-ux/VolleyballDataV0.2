@@ -17,7 +17,7 @@ DB_PATH = os.path.join(BASE_DIR, "volleyball_stats_v2.db")
 
 # Leave blank while testing locally so app2.py reads your local volleyball_stats_v2.db;
 # paste your GitHub Release asset URL here before pushing to Streamlit Cloud.
-REMOTE_DB_URL = "https://github.com/aaronkuhlman24-ux/VolleyballDataV0.2/releases/download/aaronkuhlman24-ux/volleyball_stats_v2.db"
+REMOTE_DB_URL = "https://github.com/aaronkuhlman24-ux/VolleyballDataV0.2/releases/latest/download/volleyball_stats_v2.db"
 
 st.markdown("""
 <style>
